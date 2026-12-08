@@ -1,11 +1,12 @@
 skill,job_count,share_of_jobs_pct
-Machine Learning,11,2.8
-Python,10,2.5
-Excel,9,2.3
-SQL,9,2.3
-Power BI,6,1.5
-Tableau,3,0.8
-GCP,3,0.8
+Machine Learning,12,2.9
+Python,11,2.6
+SQL,10,2.4
+Excel,9,2.2
+Power BI,6,1.4
+Tableau,3,0.7
+GCP,2,0.5
 ETL,2,0.5
 Snowflake,2,0.5
 AWS,2,0.5
+Spark,1,0.2
